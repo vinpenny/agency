@@ -2,7 +2,7 @@
 
 > Start getting real results with AI.
 
-Upclicker helps businesses find slow work, improve the process, and use AI where it helps.
+Upclicker helps businesses find the bottleneck that is costing time, fix the process behind it, and deploy AI where it earns its keep.
 
 ## Main page
 
@@ -11,9 +11,13 @@ Upclicker helps businesses find slow work, improve the process, and use AI where
 
 ## Services
 
-- Clarity call: A short call about one slow task, stuck process, or idea.
-- Workflow sprint: Map a process, choose a small experiment, and build a version the team can use.
-- Ongoing partner: Continue improving the system, habits, and judgement around it.
+- Clarity call: Talk through one slow task, stuck process, or idea you want to test. 30 minutes. No prep.
+- Workflow sprint: Map the work, find the leverage point, and build something the team actually uses.
+- Ongoing partner: Keep finding the next bottleneck and building the system to remove it.
+
+## Why Upclicker
+
+The work is led by someone who has built and exited an agency, built products, run teams, and trained people to use systems that actually stuck. AI is the newest tool in that kit, not the whole job.
 
 ## Contact
 

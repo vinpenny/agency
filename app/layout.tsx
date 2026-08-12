@@ -10,12 +10,6 @@ export const metadata: Metadata = {
   description:
     "Start getting real results with practical AI systems. Find what slows work down, improve the process, and use AI where it helps.",
   applicationName: "Upclicker",
-  keywords: [
-    "AI consulting",
-    "AI workflow design",
-    "AI automation for small business",
-    "business process improvement",
-  ],
   alternates: {
     canonical: "https://upclicker.com",
   },
@@ -26,11 +20,20 @@ export const metadata: Metadata = {
     url: "https://upclicker.com",
     siteName: "Upclicker",
     type: "website",
+    images: [
+      {
+        url: "/og-image.svg",
+        width: 1200,
+        height: 630,
+        alt: "Upclicker — AI that removes work",
+      },
+    ],
   },
   twitter: {
     card: "summary",
     title: "Upclicker — Make AI useful",
     description: "Start getting real results with AI.",
+    images: ["/og-image.svg"],
   },
   robots: {
     index: true,

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Upclicker — AI that removes work</title>
+  <desc id="desc">Practical AI consulting for real business work.</desc>
+  <defs>
+    <radialGradient id="glow" cx="76%" cy="18%" r="78%">
+      <stop offset="0" stop-color="#47a6ff" stop-opacity=".75"/>
+      <stop offset=".42" stop-color="#123b75" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#02050d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#a9d7ff"/>
+      <stop offset="1" stop-color="#47a6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#02050d"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g fill="none" stroke="#9bd2ff" stroke-opacity=".13">
+    <path d="M0 470C150 390 180 560 340 470S550 390 690 470s250 120 510-30"/>
+    <path d="M0 510C160 430 210 590 380 500s260-70 420 10 230 60 400-30"/>
+    <path d="M730 0c-30 140 120 180 80 310s-40 190 120 320"/>
+  </g>
+  <g transform="translate(78 88)">
+    <circle cx="14" cy="14" r="13" fill="none" stroke="#a9d7ff" stroke-width="2"/>
+    <path d="M5 5l18 18M23 5L5 23" stroke="url(#line)" stroke-width="2"/>
+    <circle cx="14" cy="14" r="3" fill="#47a6ff"/>
+    <text x="48" y="22" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="5">UPCLICKER</text>
+  </g>
+  <text x="78" y="310" fill="#f4f7fb" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="600" letter-spacing="-2">AI that removes work.</text>
+  <text x="82" y="366" fill="#a9d7ff" font-family="Arial, Helvetica, sans-serif" font-size="24">Find the bottleneck. Fix the process. Deploy AI where it earns its keep.</text>
+</svg>

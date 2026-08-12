@@ -74,7 +74,20 @@ a:focus-visible {
 }
 
 .noise-canvas {
-  opacity: 0.82;
+  opacity: 0.88;
+}
+
+.noise-canvas canvas {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+.noise-fallback {
+  background:
+    radial-gradient(circle at 68% 22%, rgba(71, 166, 255, 0.42), transparent 34%),
+    radial-gradient(circle at 30% 48%, rgba(20, 73, 139, 0.34), transparent 42%),
+    #02050d;
 }
 
 .field-vignette {
@@ -89,7 +102,72 @@ a:focus-visible {
     linear-gradient(90deg, rgba(147, 198, 242, 0.06) 1px, transparent 1px);
   background-size: 84px 84px;
   mask-image: linear-gradient(to bottom, black, transparent 82%);
-  opacity: 0.2;
+  opacity: 0.12;
+}
+
+.cursor-spotlight {
+  background: rgba(71, 166, 255, 0.08);
+  border: 1px solid rgba(169, 215, 255, 0.86);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 5px rgba(71, 166, 255, 0.08),
+    0 0 28px rgba(71, 166, 255, 0.34);
+  height: 34px;
+  left: -17px;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  top: -17px;
+  transform: translate3d(-100px, -100px, 0);
+  transition: opacity 180ms ease, height 180ms ease, width 180ms ease,
+    background 180ms ease, border-color 180ms ease;
+  width: 34px;
+  z-index: 20;
+}
+
+.cursor-spotlight::before,
+.cursor-spotlight::after {
+  background: var(--blue-soft);
+  content: "";
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-spotlight::before {
+  height: 1px;
+  width: 9px;
+}
+
+.cursor-spotlight::after {
+  height: 9px;
+  width: 1px;
+}
+
+.cursor-spotlight[data-visible="true"] {
+  opacity: 1;
+}
+
+.cursor-spotlight[data-interactive="true"] {
+  background: rgba(169, 215, 255, 0.18);
+  border-color: var(--ink);
+  height: 52px;
+  left: -26px;
+  top: -26px;
+  width: 52px;
+}
+
+@media (pointer: fine) and (hover: hover) {
+  body.has-custom-cursor,
+  body.has-custom-cursor * {
+    cursor: none;
+  }
+
+  body.has-custom-cursor input,
+  body.has-custom-cursor textarea {
+    cursor: text;
+  }
 }
 
 .site-header,
@@ -243,10 +321,10 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(4.4rem, 9.1vw, 8.3rem);
-  line-height: 0.91;
+  font-size: clamp(3.8rem, 7.6vw, 7rem);
+  line-height: 0.94;
   margin-bottom: 40px;
-  max-width: 950px;
+  max-width: 1080px;
 }
 
 h1 em {
@@ -327,6 +405,11 @@ h1 em {
   letter-spacing: 0.14em;
   margin: 0;
   text-transform: uppercase;
+}
+
+.signal-strip .signal-lead {
+  color: var(--blue-soft);
+  font-weight: 700;
 }
 
 .signal-strip span {
@@ -461,6 +544,14 @@ h1 em {
   max-width: 600px;
 }
 
+.credibility-section h2 {
+  max-width: 800px;
+}
+
+.credibility-section p {
+  max-width: 720px;
+}
+
 .booking-section {
   margin-left: auto;
   margin-right: auto;
@@ -574,8 +665,8 @@ h1 em {
   }
 
   h1 {
-    font-size: clamp(4.1rem, 18vw, 6.6rem);
-    line-height: 0.9;
+    font-size: clamp(3.5rem, 16vw, 5.8rem);
+    line-height: 0.92;
   }
 
   .hero-copy {
@@ -585,7 +676,8 @@ h1 em {
 
   .signal-strip {
     gap: 10px;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .signal-strip p,
