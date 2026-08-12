@@ -16,22 +16,33 @@ function supportsWebgl() {
 export function NoiseField() {
   const [webglReady, setWebglReady] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
+  const [theme, setTheme] = useState<"dark" | "light">("dark");
 
   useEffect(() => {
     const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const syncTheme = () => {
+      setTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark");
+    };
     const animationFrame = window.requestAnimationFrame(() => {
       setReducedMotion(motionQuery.matches);
       setWebglReady(supportsWebgl());
+      syncTheme();
     });
+    const themeObserver = new MutationObserver(syncTheme);
 
     const motionListener = (event: MediaQueryListEvent) => {
       setReducedMotion(event.matches);
     };
     motionQuery.addEventListener("change", motionListener);
+    themeObserver.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["data-theme"],
+    });
 
     return () => {
       window.cancelAnimationFrame(animationFrame);
       motionQuery.removeEventListener("change", motionListener);
+      themeObserver.disconnect();
     };
   }, []);
 
@@ -45,10 +56,10 @@ export function NoiseField() {
       width="100%"
       height="100%"
       colorFront="#ffffff"
-      colorMid="#47a6ff"
-      colorBack="#000000"
-      brightness={0.05}
-      contrast={0.3}
+      colorMid={theme === "light" ? "#74baff" : "#47a6ff"}
+      colorBack={theme === "light" ? "#eaf6ff" : "#000000"}
+      brightness={theme === "light" ? 0.16 : 0.05}
+      contrast={theme === "light" ? 0.2 : 0.3}
       speed={reducedMotion ? 0 : 1}
       scale={1}
       rotation={0}

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
+import { BookingEmbed } from "./booking-embed";
 import { CursorSpotlight } from "./cursor-spotlight";
 import { NoiseField } from "./noise-field";
-
-const CAL_EMBED_URL = "https://cal.com/thatvincent/30min?embed=true&theme=dark";
+import { ThemeToggle } from "./theme-toggle";
 
 export const metadata: Metadata = {
   title: { absolute: "Upclicker — Make AI useful" },
@@ -72,6 +72,7 @@ export default function Home() {
         <nav className="site-nav" aria-label="Main navigation">
           <a href="#approach">Approach</a>
           <a href="#ways-to-work">Ways to work</a>
+          <ThemeToggle />
           <a className="nav-cta" href="#book">
             Book a call <span aria-hidden="true">↓</span>
           </a>
@@ -236,11 +237,7 @@ export default function Home() {
           </p>
         </div>
         <div className="booking-frame">
-          <iframe
-            src={CAL_EMBED_URL}
-            title="Book a 30-minute call with Upclicker"
-            loading="lazy"
-          />
+          <BookingEmbed />
         </div>
       </section>
 

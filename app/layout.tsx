@@ -47,8 +47,18 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#02050d",
-  colorScheme: "dark",
+  colorScheme: "dark light",
 };
+
+const themeBootScript = `(() => {
+  try {
+    const theme = localStorage.getItem("upclicker-theme") === "light" ? "light" : "dark";
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+  } catch {
+    document.documentElement.dataset.theme = "dark";
+  }
+})();`;
 
 export default function RootLayout({
   children,
@@ -56,7 +66,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-theme="dark" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeBootScript }} />
+      </head>
       <body>{children}</body>
     </html>
   );

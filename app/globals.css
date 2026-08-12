@@ -4,12 +4,48 @@
   --ink: #f4f7fb;
   --muted: #9ca9bb;
   --muted-dark: #68788f;
+  --copy: #c7d0dd;
   --line: rgba(205, 221, 245, 0.14);
   --line-strong: rgba(205, 221, 245, 0.24);
   --blue: #47a6ff;
   --blue-soft: #a9d7ff;
   --night: #02050d;
   --panel: rgba(7, 15, 28, 0.7);
+  --nav-cta-bg: rgba(244, 247, 251, 0.96);
+  --nav-cta-ink: #06101f;
+  --button-primary-ink: #02101f;
+  --button-light-ink: #071222;
+  --booking-bg: #101010;
+  --featured-start: rgba(32, 108, 190, 0.32);
+  --featured-end: rgba(7, 15, 28, 0.7);
+  --cursor-fill: rgba(71, 166, 255, 0.08);
+  --cursor-line: rgba(169, 215, 255, 0.86);
+  --cursor-glow: rgba(71, 166, 255, 0.34);
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --ink: #11243b;
+  --muted: #526b85;
+  --muted-dark: #71849a;
+  --copy: #38536f;
+  --line: rgba(41, 84, 124, 0.16);
+  --line-strong: rgba(24, 105, 175, 0.3);
+  --blue: #0877ce;
+  --blue-soft: #126fb9;
+  --night: #f7fbff;
+  --panel: rgba(255, 255, 255, 0.72);
+  --nav-cta-bg: #10273f;
+  --nav-cta-ink: #ffffff;
+  --button-primary-ink: #ffffff;
+  --button-light-ink: #ffffff;
+  --booking-bg: #ffffff;
+  --featured-start: rgba(145, 206, 255, 0.72);
+  --featured-end: rgba(255, 255, 255, 0.86);
+  --cursor-fill: rgba(8, 119, 206, 0.1);
+  --cursor-line: rgba(8, 91, 160, 0.76);
+  --cursor-glow: rgba(8, 119, 206, 0.28);
+  color-scheme: light;
 }
 
 * {
@@ -29,6 +65,7 @@ body {
   font-size: 16px;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  transition: background 240ms ease, color 240ms ease;
 }
 
 a {
@@ -52,6 +89,13 @@ a:focus-visible {
   position: relative;
   background:
     radial-gradient(circle at 78% 7%, rgba(22, 78, 149, 0.16), transparent 26rem),
+    var(--night);
+  transition: background 240ms ease;
+}
+
+:root[data-theme="light"] .site-shell {
+  background:
+    radial-gradient(circle at 78% 7%, rgba(95, 183, 255, 0.26), transparent 29rem),
     var(--night);
 }
 
@@ -90,10 +134,23 @@ a:focus-visible {
     #02050d;
 }
 
+:root[data-theme="light"] .noise-fallback {
+  background:
+    radial-gradient(circle at 68% 22%, rgba(61, 157, 244, 0.32), transparent 34%),
+    radial-gradient(circle at 30% 48%, rgba(166, 218, 255, 0.36), transparent 42%),
+    #f7fbff;
+}
+
 .field-vignette {
   background:
     linear-gradient(180deg, rgba(2, 5, 13, 0.12) 0%, rgba(2, 5, 13, 0.35) 58%, var(--night) 100%),
     linear-gradient(90deg, rgba(2, 5, 13, 0.9) 0%, rgba(2, 5, 13, 0.18) 58%, rgba(2, 5, 13, 0.56) 100%);
+}
+
+:root[data-theme="light"] .field-vignette {
+  background:
+    linear-gradient(180deg, rgba(247, 251, 255, 0.06) 0%, rgba(247, 251, 255, 0.35) 58%, var(--night) 100%),
+    linear-gradient(90deg, rgba(247, 251, 255, 0.2) 0%, rgba(247, 251, 255, 0.04) 58%, rgba(247, 251, 255, 0.2) 100%);
 }
 
 .field-grid {
@@ -105,13 +162,20 @@ a:focus-visible {
   opacity: 0.12;
 }
 
+:root[data-theme="light"] .field-grid {
+  background-image:
+    linear-gradient(rgba(21, 113, 188, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(21, 113, 188, 0.1) 1px, transparent 1px);
+  opacity: 0.18;
+}
+
 .cursor-spotlight {
-  background: rgba(71, 166, 255, 0.08);
-  border: 1px solid rgba(169, 215, 255, 0.86);
+  background: var(--cursor-fill);
+  border: 1px solid var(--cursor-line);
   border-radius: 50%;
   box-shadow:
-    0 0 0 5px rgba(71, 166, 255, 0.08),
-    0 0 28px rgba(71, 166, 255, 0.34);
+    0 0 0 5px var(--cursor-fill),
+    0 0 28px var(--cursor-glow);
   height: 34px;
   left: -17px;
   opacity: 0;
@@ -242,7 +306,7 @@ a:focus-visible {
 .site-nav {
   align-items: center;
   display: flex;
-  gap: 30px;
+  gap: 22px;
 }
 
 .site-nav > a:not(.nav-cta),
@@ -257,11 +321,55 @@ a:focus-visible {
   color: var(--ink);
 }
 
+.theme-toggle {
+  align-items: center;
+  background: rgba(136, 159, 190, 0.12);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--muted);
+  display: inline-flex;
+  font: inherit;
+  height: 32px;
+  justify-content: center;
+  padding: 0;
+  transition: background 180ms ease, border-color 180ms ease, color 180ms ease,
+    transform 180ms ease;
+  width: 32px;
+}
+
+.theme-toggle:hover {
+  background: rgba(71, 166, 255, 0.14);
+  border-color: rgba(71, 166, 255, 0.45);
+  color: var(--ink);
+  transform: translateY(-1px);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--blue-soft);
+  outline-offset: 5px;
+}
+
+.theme-toggle[data-active="true"] {
+  background: rgba(8, 119, 206, 0.1);
+  border-color: rgba(8, 119, 206, 0.28);
+  color: var(--blue);
+}
+
+.theme-toggle svg {
+  fill: none;
+  height: 15px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  width: 15px;
+}
+
 .nav-cta {
   align-items: center;
-  background: rgba(244, 247, 251, 0.96);
+  background: var(--nav-cta-bg);
   border-radius: 999px;
-  color: #06101f;
+  color: var(--nav-cta-ink);
   display: inline-flex;
   font-size: 0.82rem;
   font-weight: 700;
@@ -333,7 +441,7 @@ h1 em {
 }
 
 .hero-copy {
-  color: #c7d0dd;
+  color: var(--copy);
   font-size: clamp(1.05rem, 1.45vw, 1.28rem);
   line-height: 1.52;
   margin-bottom: 34px;
@@ -361,11 +469,11 @@ h1 em {
 
 .button-primary {
   background: var(--blue);
-  color: #02101f;
+  color: var(--button-primary-ink);
 }
 
 .text-link {
-  color: #c7d0dd;
+  color: var(--copy);
   font-size: 0.86rem;
   transition: color 180ms ease;
 }
@@ -487,7 +595,7 @@ h1 em {
   flex-direction: column;
   min-height: 340px;
   padding: 28px;
-  transition: border-color 180ms ease, transform 180ms ease;
+  transition: background 240ms ease, border-color 180ms ease, transform 180ms ease;
 }
 
 .work-card:hover {
@@ -497,7 +605,7 @@ h1 em {
 
 .work-card-featured {
   background:
-    linear-gradient(145deg, rgba(32, 108, 190, 0.32), rgba(7, 15, 28, 0.7) 62%),
+    linear-gradient(145deg, var(--featured-start), var(--featured-end) 62%),
     var(--panel);
   border-color: rgba(71, 166, 255, 0.35);
 }
@@ -581,7 +689,7 @@ h1 em {
 }
 
 .booking-frame {
-  background: #101010;
+  background: var(--booking-bg);
   border: 1px solid var(--line);
   border-radius: 12px;
   margin-top: 54px;
@@ -606,7 +714,7 @@ h1 em {
 
 .button-light {
   background: var(--ink);
-  color: #071222;
+  color: var(--button-light-ink);
   margin-top: 34px;
 }
 
@@ -657,6 +765,10 @@ h1 em {
   .nav-cta {
     font-size: 0.72rem;
     padding: 10px 13px;
+  }
+
+  .site-nav {
+    gap: 12px;
   }
 
   .hero {
@@ -763,6 +875,7 @@ h1 em {
     grid-row: 1;
   }
 }
+
 
 @media (prefers-reduced-motion: reduce) {
   html {

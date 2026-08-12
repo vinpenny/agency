@@ -39,6 +39,8 @@ test("server-renders the Upclicker landing page", async () => {
   assert.match(html, /https:\/\/cal\.com\/thatvincent\/30min/);
   assert.match(html, /href="#book">Book a 30-minute call/);
   assert.match(html, /href="#book">Schedule a call/);
+  assert.match(html, /aria-label="Use light mode"/);
+  assert.match(html, /theme=dark/);
   assert.doesNotMatch(html, /href="https:\/\/cal\.com\/thatvincent\/30min"/);
   assert.match(html, /embed=true&amp;theme=dark|embed=true&theme=dark/);
   assert.match(html, /application\/ld\+json/);
