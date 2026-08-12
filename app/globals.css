@@ -461,6 +461,50 @@ h1 em {
   max-width: 600px;
 }
 
+.booking-section {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1240px;
+  padding: 112px 8% 42px;
+  position: relative;
+  width: calc(100% - 64px);
+  z-index: 1;
+}
+
+.booking-intro {
+  max-width: 600px;
+}
+
+.booking-intro h2 {
+  font-size: clamp(2.4rem, 4.6vw, 4.2rem);
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.booking-intro > p:last-child {
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+  max-width: 480px;
+}
+
+.booking-frame {
+  background: #101010;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin-top: 54px;
+  min-height: 720px;
+  overflow: hidden;
+}
+
+.booking-frame iframe {
+  border: 0;
+  display: block;
+  height: 720px;
+  width: 100%;
+}
+
 .closing-section {
   padding: 158px 8% 168px;
 }
@@ -587,6 +631,20 @@ h1 em {
     gap: 18px;
     grid-template-columns: 34px minmax(0, 1fr);
     padding: 64px 0;
+  }
+
+  .booking-section {
+    padding: 82px 0 30px;
+    width: calc(100% - 36px);
+  }
+
+  .booking-frame {
+    margin-top: 38px;
+    min-height: 850px;
+  }
+
+  .booking-frame iframe {
+    height: 850px;
   }
 
   .truth-section h2 {

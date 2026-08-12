@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { NoiseField } from "./noise-field";
 
-const CAL_URL = "https://cal.com/upclicker";
+const CAL_URL = "https://cal.com/thatvincent/30min";
+const CAL_EMBED_URL = "https://cal.com/thatvincent/30min?embed=true&theme=dark";
 
 export const metadata: Metadata = {
   title: { absolute: "Upclicker — Practical AI consulting" },
@@ -187,6 +188,24 @@ export default function Home() {
             made-up case studies. I am starting with a small number of people,
             listening closely, and building from what is genuinely useful.
           </p>
+        </div>
+      </section>
+
+      <section className="booking-section" id="book" aria-labelledby="booking-title">
+        <div className="booking-intro">
+          <p className="eyebrow">Book a conversation</p>
+          <h2 id="booking-title">Choose a time that works.</h2>
+          <p>
+            A 30-minute conversation is enough to find one useful place to
+            begin. No preparation or polished brief required.
+          </p>
+        </div>
+        <div className="booking-frame">
+          <iframe
+            src={CAL_EMBED_URL}
+            title="Schedule a 30 minute conversation with Upclicker"
+            loading="lazy"
+          />
         </div>
       </section>
 

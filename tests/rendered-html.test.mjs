@@ -31,7 +31,9 @@ test("server-renders the Upclicker landing page", async () => {
   assert.match(html, /<title>Upclicker — Practical AI consulting<\/title>/i);
   assert.match(html, /Make your business/);
   assert.match(html, /Clarity session/);
-  assert.match(html, /https:\/\/cal\.com\/upclicker/);
+  assert.match(html, /https:\/\/cal\.com\/thatvincent\/30min/);
+  assert.match(html, /Schedule a 30 minute conversation with Upclicker/);
+  assert.match(html, /embed=true&amp;theme=dark|embed=true&theme=dark/);
   assert.match(html, /application\/ld\+json/);
   assert.doesNotMatch(html, /Your site is taking shape|codex-preview|react-loading-skeleton/i);
 });
