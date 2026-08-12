@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { NoiseField } from "./noise-field";
 
-const CAL_URL = "https://cal.com/thatvincent/30min";
 const CAL_EMBED_URL = "https://cal.com/thatvincent/30min?embed=true&theme=dark";
 
 export const metadata: Metadata = {
-  title: { absolute: "Upclicker — Practical AI consulting" },
+  title: { absolute: "Upclicker — Make AI useful" },
   description:
-    "Upclicker helps businesses improve the work that slows them down with practical AI systems.",
+    "Start getting real results with practical AI systems. Upclicker helps businesses find slow work, improve the process, and use AI where it helps.",
 };
 
 const structuredData = {
@@ -16,7 +15,7 @@ const structuredData = {
   name: "Upclicker",
   url: "https://upclicker.com",
   description:
-    "Practical AI consulting for businesses: find what slows work down, improve the process, and use AI where it helps.",
+    "Start getting real results: find what slows work down, improve the process, and use AI where it helps.",
   areaServed: "Worldwide",
   serviceType: [
     "AI consulting",
@@ -51,8 +50,8 @@ export default function Home() {
         <nav className="site-nav" aria-label="Main navigation">
           <a href="#approach">Approach</a>
           <a href="#ways-to-work">Ways to work</a>
-          <a className="nav-cta" href={CAL_URL} target="_blank" rel="noreferrer">
-            Book a call <span aria-hidden="true">↗</span>
+          <a className="nav-cta" href="#book">
+            Book a call <span aria-hidden="true">↓</span>
           </a>
         </nav>
       </header>
@@ -60,7 +59,7 @@ export default function Home() {
       <section className="hero" id="top" aria-labelledby="hero-title">
         <div className="eyebrow">
           <span className="eyebrow-dot" aria-hidden="true" />
-          Practical AI consulting
+          Start getting real results
         </div>
         <h1 id="hero-title">
           Make AI <em>useful</em>
@@ -72,8 +71,8 @@ export default function Home() {
           it helps.
         </p>
         <div className="hero-actions">
-          <a className="button button-primary" href={CAL_URL} target="_blank" rel="noreferrer">
-            Book a 30-minute call <span aria-hidden="true">↗</span>
+          <a className="button button-primary" href="#book">
+            Book a 30-minute call <span aria-hidden="true">↓</span>
           </a>
           <a className="text-link" href="#approach">
             How it works <span aria-hidden="true">↓</span>
@@ -210,8 +209,8 @@ export default function Home() {
       <section className="closing-section" aria-labelledby="closing-title">
         <p className="eyebrow">Ready when you are</p>
         <h2 id="closing-title">Ready to make one thing easier?</h2>
-        <a className="button button-light" href={CAL_URL} target="_blank" rel="noreferrer">
-          Book a 30-minute call <span aria-hidden="true">↗</span>
+        <a className="button button-light" href="#book">
+          Book a 30-minute call <span aria-hidden="true">↓</span>
         </a>
       </section>
 
@@ -222,9 +221,9 @@ export default function Home() {
           </span>
           <span>UPCLICKER</span>
         </a>
-        <p>Practical AI for real business work.</p>
-        <a className="footer-link" href={CAL_URL} target="_blank" rel="noreferrer">
-          Cal.com <span aria-hidden="true">↗</span>
+        <p>© 2026 YeahWow LLC. All rights reserved.</p>
+        <a className="footer-link" href="#book">
+          Schedule a call <span aria-hidden="true">↓</span>
         </a>
       </footer>
     </main>

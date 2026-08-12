@@ -1,12 +1,13 @@
 # Upclicker
 
-> Practical AI consulting for real business work.
+> Start getting real results with AI.
 
-Upclicker helps businesses improve the work that slows them down with practical AI systems.
+Upclicker helps businesses find slow work, improve the process, and use AI where it helps.
 
 ## Main page
 
 - [Home](https://upclicker.com/): Services, approach, and contact path.
+- [Full context](https://upclicker.com/llms-full.txt): Detailed description of the work, approach, and available services.
 
 ## Services
 
@@ -16,4 +17,4 @@ Upclicker helps businesses improve the work that slows them down with practical 
 
 ## Contact
 
-- Book a call: https://cal.com/thatvincent/30min
+- Schedule a call: https://upclicker.com/#book

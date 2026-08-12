@@ -1,8 +1,10 @@
-# Upclicker — practical AI consulting
+# Upclicker — Make AI useful
+
+> Start getting real results with AI.
 
 ## What Upclicker does
 
-Upclicker helps businesses improve the work that slows them down with practical AI systems. The work starts with the business process, not with a specific tool.
+Upclicker helps businesses find slow work, improve the process, and use AI where it helps. The work starts with the business process, not with a specific tool.
 
 ## Working approach
 
@@ -30,4 +32,4 @@ Upclicker is an early-stage consulting practice. The public site does not claim 
 
 ## Contact
 
-Book a call at https://cal.com/thatvincent/30min.
+Schedule a call at https://upclicker.com/#book. The page contains an embedded scheduling interface.

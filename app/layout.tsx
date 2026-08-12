@@ -4,11 +4,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://upclicker.com"),
   title: {
-    default: "Upclicker — Practical AI consulting",
+    default: "Upclicker — Make AI useful",
     template: "%s — Upclicker",
   },
   description:
-    "Practical AI consulting for businesses. Find what slows work down, improve the process, and use AI where it helps.",
+    "Start getting real results with practical AI systems. Find what slows work down, improve the process, and use AI where it helps.",
   applicationName: "Upclicker",
   keywords: [
     "AI consulting",
@@ -20,18 +20,17 @@ export const metadata: Metadata = {
     canonical: "https://upclicker.com",
   },
   openGraph: {
-    title: "Upclicker — Practical AI consulting",
+    title: "Upclicker — Make AI useful",
     description:
-      "Find what slows work down, improve the process, and use AI where it helps.",
+      "Start getting real results with practical AI systems. Find what slows work down, improve the process, and use AI where it helps.",
     url: "https://upclicker.com",
     siteName: "Upclicker",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "Upclicker — Practical AI consulting",
-    description:
-      "Practical AI consulting for real business work.",
+    title: "Upclicker — Make AI useful",
+    description: "Start getting real results with AI.",
   },
   robots: {
     index: true,

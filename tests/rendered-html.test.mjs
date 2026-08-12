@@ -28,11 +28,14 @@ test("server-renders the Upclicker landing page", async () => {
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
 
   const html = await response.text();
-  assert.match(html, /<title>Upclicker — Practical AI consulting<\/title>/i);
+  assert.match(html, /<title>Upclicker — Make AI useful<\/title>/i);
+  assert.match(html, /Start getting real results/);
   assert.match(html, /Make AI/);
   assert.match(html, /Clarity call/);
   assert.match(html, /https:\/\/cal\.com\/thatvincent\/30min/);
-  assert.match(html, /Book a 30-minute call with Upclicker/);
+  assert.match(html, /href="#book">Book a 30-minute call/);
+  assert.match(html, /href="#book">Schedule a call/);
+  assert.doesNotMatch(html, /href="https:\/\/cal\.com\/thatvincent\/30min"/);
   assert.match(html, /embed=true&amp;theme=dark|embed=true&theme=dark/);
   assert.match(html, /application\/ld\+json/);
   assert.doesNotMatch(html, /Your site is taking shape|codex-preview|react-loading-skeleton/i);
