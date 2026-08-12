@@ -2,27 +2,27 @@
 
 ## What Upclicker does
 
-Upclicker helps people find work that feels heavier than it should, then make the next step clearer, calmer, and more useful with AI. The work starts with the business process, not with a specific tool.
+Upclicker helps businesses improve the work that slows them down with practical AI systems. The work starts with the business process, not with a specific tool.
 
 ## Working approach
 
-1. See the friction: review where time disappears, people repeat themselves, and handoffs become difficult.
-2. Make the next step obvious: name the result worth pursuing and document what should stay human and under control.
-3. Build only what earns its keep: use AI when it helps, or use a clearer process when that is enough.
+1. Find what slows work down: review tasks that take too long, repeat too often, or fall between people.
+2. Set a clear goal: choose one result that matters and keep people in control of the work and decisions.
+3. Build what helps: improve the process first, then use AI where it saves time or makes work better.
 
 ## Ways to begin
 
-### Clarity session
+### Clarity call
 
-A focused conversation about one workflow, one bottleneck, or one idea.
+A short call about one slow task, stuck process, or idea.
 
 ### Workflow sprint
 
-Map the current process, choose a small experiment, and build a version the team can use.
+Map the work, test a better way, and build something the team can use.
 
 ### Ongoing partner
 
-Keep improving the system, habits, and judgement around it as the business changes.
+Keep improving the systems and habits as the business changes.
 
 ## Current evidence
 
@@ -30,4 +30,4 @@ Upclicker is an early-stage consulting practice. The public site does not claim 
 
 ## Contact
 
-Book a conversation at https://cal.com/thatvincent/30min.
+Book a call at https://cal.com/thatvincent/30min.

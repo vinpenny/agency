@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: "%s — Upclicker",
   },
   description:
-    "Practical AI consulting for small teams. Find the friction, shape the workflow, and make useful tools stick.",
+    "Practical AI consulting for businesses. Find what slows work down, improve the process, and use AI where it helps.",
   applicationName: "Upclicker",
   keywords: [
     "AI consulting",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Upclicker — Practical AI consulting",
     description:
-      "Find the friction, shape the workflow, and make useful AI tools stick.",
+      "Find what slows work down, improve the process, and use AI where it helps.",
     url: "https://upclicker.com",
     siteName: "Upclicker",
     type: "website",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Upclicker — Practical AI consulting",
     description:
-      "Practical AI consulting for the work behind the work.",
+      "Practical AI consulting for real business work.",
   },
   robots: {
     index: true,

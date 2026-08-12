@@ -7,7 +7,7 @@ const CAL_EMBED_URL = "https://cal.com/thatvincent/30min?embed=true&theme=dark";
 export const metadata: Metadata = {
   title: { absolute: "Upclicker — Practical AI consulting" },
   description:
-    "Upclicker helps small teams find useful, human-sized ways to use AI in the work they already do.",
+    "Upclicker helps businesses improve the work that slows them down with practical AI systems.",
 };
 
 const structuredData = {
@@ -16,7 +16,7 @@ const structuredData = {
   name: "Upclicker",
   url: "https://upclicker.com",
   description:
-    "Practical AI consulting for small teams: find the friction, shape the workflow, and make useful tools stick.",
+    "Practical AI consulting for businesses: find what slows work down, improve the process, and use AI where it helps.",
   areaServed: "Worldwide",
   serviceType: [
     "AI consulting",
@@ -52,7 +52,7 @@ export default function Home() {
           <a href="#approach">Approach</a>
           <a href="#ways-to-work">Ways to work</a>
           <a className="nav-cta" href={CAL_URL} target="_blank" rel="noreferrer">
-            Book a conversation <span aria-hidden="true">↗</span>
+            Book a call <span aria-hidden="true">↗</span>
           </a>
         </nav>
       </header>
@@ -60,44 +60,44 @@ export default function Home() {
       <section className="hero" id="top" aria-labelledby="hero-title">
         <div className="eyebrow">
           <span className="eyebrow-dot" aria-hidden="true" />
-          Practical AI consulting for small teams
+          Practical AI consulting
         </div>
         <h1 id="hero-title">
-          Make your business
+          Make AI <em>useful</em>
           <br />
-          <em>lighter.</em>
+          in your business.
         </h1>
         <p className="hero-copy">
-          I help people find the work that feels heavier than it should — then
-          make the next step clearer, calmer, and more useful with AI.
+          Find the work that takes too long. Improve the process. Use AI where
+          it helps.
         </p>
         <div className="hero-actions">
           <a className="button button-primary" href={CAL_URL} target="_blank" rel="noreferrer">
-            Start with a conversation <span aria-hidden="true">↗</span>
+            Book a 30-minute call <span aria-hidden="true">↗</span>
           </a>
           <a className="text-link" href="#approach">
-            See how I work <span aria-hidden="true">↓</span>
+            How it works <span aria-hidden="true">↓</span>
           </a>
         </div>
         <p className="hero-note">
           <span className="status-dot" aria-hidden="true" />
-          One useful conversation. No big pitch.
+          Bring one real problem.
         </p>
       </section>
 
       <section className="signal-strip" aria-label="Upclicker focus">
-        <p>Less noise</p>
+        <p>Less busywork</p>
         <span aria-hidden="true">/</span>
-        <p>Better systems</p>
+        <p>Clearer systems</p>
         <span aria-hidden="true">/</span>
-        <p>More room to think</p>
+        <p>More time for what matters</p>
       </section>
 
       <section className="section approach-section" id="approach" aria-labelledby="approach-title">
         <div className="section-intro">
-          <p className="eyebrow">A simple working rhythm</p>
+          <p className="eyebrow">How I work</p>
           <h2 id="approach-title">
-            Start with the work.
+            Start with the problem.
             <br />
             Not the tool.
           </h2>
@@ -107,30 +107,30 @@ export default function Home() {
           <article className="approach-item">
             <span className="item-index">01</span>
             <div>
-              <h3>See the friction</h3>
+              <h3>Find what slows you down</h3>
               <p>
-                We look at the real process: where time disappears, where
-                people repeat themselves, and where the handoffs get messy.
+                Look at the tasks that take too long, repeat too often, or
+                fall between people.
               </p>
             </div>
           </article>
           <article className="approach-item">
             <span className="item-index">02</span>
             <div>
-              <h3>Make the next step obvious</h3>
+              <h3>Set a clear goal</h3>
               <p>
-                We name the result worth pursuing and document the parts that
-                should stay human, simple, and under control.
+                Choose one result that matters. Keep people in control of the
+                work and the decisions.
               </p>
             </div>
           </article>
           <article className="approach-item">
             <span className="item-index">03</span>
             <div>
-              <h3>Build only what earns its keep</h3>
+              <h3>Build what helps</h3>
               <p>
-                If AI helps, we use it. If a clearer process is enough, we do
-                that instead. The goal is useful work, not more software.
+                Improve the process first. Then use AI only where it saves time
+                or makes the work better.
               </p>
             </div>
           </article>
@@ -139,41 +139,40 @@ export default function Home() {
 
       <section className="section work-section" id="ways-to-work" aria-labelledby="work-title">
         <div className="section-intro">
-          <p className="eyebrow">Ways to begin</p>
+          <p className="eyebrow">Ways to work together</p>
           <h2 id="work-title">
-            Bring one real problem.
+            Start with one problem.
             <br />
-            We will start there.
+            Build from there.
           </h2>
         </div>
 
         <div className="work-grid">
           <article className="work-card work-card-featured">
-            <p className="card-kicker">01 / Find the opportunity</p>
-            <h3>Clarity session</h3>
+            <p className="card-kicker">01 / Understand the problem</p>
+            <h3>Clarity call</h3>
             <p>
-              A focused conversation about one workflow, one bottleneck, or
-              one idea you want to make real.
+              Talk through one slow task, stuck process, or idea you want to
+              test.
             </p>
-            <span className="card-note">A calm first step</span>
+            <span className="card-note">30 minutes. No prep.</span>
           </article>
           <article className="work-card">
-            <p className="card-kicker">02 / Shape the system</p>
+            <p className="card-kicker">02 / Improve the process</p>
             <h3>Workflow sprint</h3>
             <p>
-              Map the current process, choose a small experiment, and build a
-              version your team can actually use.
+              Map the work. Test a better way. Build something your team can
+              use.
             </p>
-            <span className="card-note">Small, specific, measurable</span>
+            <span className="card-note">Clear scope. Real output.</span>
           </article>
           <article className="work-card">
-            <p className="card-kicker">03 / Make it stick</p>
+            <p className="card-kicker">03 / Keep improving</p>
             <h3>Ongoing partner</h3>
             <p>
-              Keep improving the system, the habits, and the judgement around
-              it as your business changes.
+              Keep improving the systems and habits as your business changes.
             </p>
-            <span className="card-note">Less tool-chasing</span>
+            <span className="card-note">Advice, builds, and training.</span>
           </article>
         </div>
       </section>
@@ -181,29 +180,28 @@ export default function Home() {
       <section className="truth-section" aria-labelledby="truth-title">
         <div className="truth-mark" aria-hidden="true">✳</div>
         <div>
-          <p className="eyebrow">Early days, by design</p>
-          <h2 id="truth-title">No invented proof. Just useful work.</h2>
+          <p className="eyebrow">Starting small</p>
+          <h2 id="truth-title">Make it useful first.</h2>
           <p>
-            This site is a place to begin the conversation — not a wall of
-            made-up case studies. I am starting with a small number of people,
-            listening closely, and building from what is genuinely useful.
+            I am starting with a small number of projects. Each one begins with
+            a real problem and ends with a system that should help.
           </p>
         </div>
       </section>
 
       <section className="booking-section" id="book" aria-labelledby="booking-title">
         <div className="booking-intro">
-          <p className="eyebrow">Book a conversation</p>
-          <h2 id="booking-title">Choose a time that works.</h2>
+          <p className="eyebrow">Book a call</p>
+          <h2 id="booking-title">Bring one real problem.</h2>
           <p>
-            A 30-minute conversation is enough to find one useful place to
-            begin. No preparation or polished brief required.
+            In 30 minutes, we can look at what is getting in the way and where
+            AI may help. No prep needed.
           </p>
         </div>
         <div className="booking-frame">
           <iframe
             src={CAL_EMBED_URL}
-            title="Schedule a 30 minute conversation with Upclicker"
+            title="Book a 30-minute call with Upclicker"
             loading="lazy"
           />
         </div>
@@ -211,9 +209,9 @@ export default function Home() {
 
       <section className="closing-section" aria-labelledby="closing-title">
         <p className="eyebrow">Ready when you are</p>
-        <h2 id="closing-title">Let&apos;s find one thing to make lighter.</h2>
+        <h2 id="closing-title">Ready to make one thing easier?</h2>
         <a className="button button-light" href={CAL_URL} target="_blank" rel="noreferrer">
-          Book a conversation <span aria-hidden="true">↗</span>
+          Book a 30-minute call <span aria-hidden="true">↗</span>
         </a>
       </section>
 
@@ -224,7 +222,7 @@ export default function Home() {
           </span>
           <span>UPCLICKER</span>
         </a>
-        <p>Practical AI for the work behind the work.</p>
+        <p>Practical AI for real business work.</p>
         <a className="footer-link" href={CAL_URL} target="_blank" rel="noreferrer">
           Cal.com <span aria-hidden="true">↗</span>
         </a>

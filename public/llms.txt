@@ -1,8 +1,8 @@
 # Upclicker
 
-> Practical AI consulting for the work behind the work.
+> Practical AI consulting for real business work.
 
-Upclicker helps small teams find useful, human-sized ways to use AI in the work they already do.
+Upclicker helps businesses improve the work that slows them down with practical AI systems.
 
 ## Main page
 
@@ -10,10 +10,10 @@ Upclicker helps small teams find useful, human-sized ways to use AI in the work 
 
 ## Services
 
-- Clarity session: A focused conversation about one workflow, bottleneck, or idea.
+- Clarity call: A short call about one slow task, stuck process, or idea.
 - Workflow sprint: Map a process, choose a small experiment, and build a version the team can use.
 - Ongoing partner: Continue improving the system, habits, and judgement around it.
 
 ## Contact
 
-- Book a conversation: https://cal.com/thatvincent/30min
+- Book a call: https://cal.com/thatvincent/30min
